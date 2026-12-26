@@ -1,0 +1,1 @@
+export default function TrackSelector({track,onChange}){return <div className="segmented"><button className={track==='hybris'?'active':''} onClick={()=>onChange('hybris')}>SAP Commerce 2211</button><button className={track==='sysdesign'?'active':''} onClick={()=>onChange('sysdesign')}>System Design</button></div>}

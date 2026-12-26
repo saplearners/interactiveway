@@ -1,0 +1,1 @@
+export default function Header(){return <header className="topbar"><div className="brand-mark">IW</div><div><strong>InteractiveWay</strong><small>SAP Commerce 2211 · System Design</small></div><span className="baseline">2211 BASELINE</span></header>}

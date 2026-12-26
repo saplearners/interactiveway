@@ -1,0 +1,1 @@
+export default function MindMapNode({node,selected,mastered,onSelect}){return <button className={`topic-node ${selected?'selected':''}`} onClick={()=>onSelect(node)}><span className="node-dot" style={{background:node.accent||'#38bdf8'}}/ ><span>{node.title}</span>{mastered&&<i>✓</i>}</button>}

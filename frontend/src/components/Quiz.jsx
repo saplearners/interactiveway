@@ -1,0 +1,3 @@
+import {useState} from 'react';
+export default function Quiz({node}){const quiz=node?.["fresher"]?.quiz||node?.quiz;if(!quiz)return <div className="detail-block"><h3>Knowledge check</h3><p>Select a topic with an available quiz to practice. More quizzes can be added to the topic data.</p></div>;return <QuizCard quiz={quiz}/>;}
+function QuizCard({quiz}){const [answer,setAnswer]=useState(null);return <div className="detail-block"><h3>Quick quiz</h3><p>{quiz.q}</p>{quiz.options.map((o,i)=><button key={i} className={`quiz-option ${answer===i?'picked':''}`} onClick={()=>setAnswer(i)}>{o}</button>)}{answer!==null&&<p className={answer===quiz.answer?'correct':'incorrect'}>{answer===quiz.answer?'Correct!':'Not quite.'} {quiz.explanation}</p>}</div>}

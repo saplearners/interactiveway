@@ -1,0 +1,1 @@
+export default function ProgressDashboard({total,mastered}){const pct=total?Math.round(mastered/total*100):0;return <section className="progress-card"><div><strong>Mastery</strong><b>{mastered} / {total}</b></div><div className="progress-track"><span style={{width:pct+'%'}}/></div><small>{pct}% completed · saved in this browser</small></section>}
